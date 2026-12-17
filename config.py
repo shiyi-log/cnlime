@@ -1,7 +1,8 @@
+import os
 # config.py
 
 # Telegram Bot Token
-REDACTED_TELEGRAM_BOT_TOKEN
+TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 ADMIN_IDS = [6295479952, 1457254228]
 
 # API版本
